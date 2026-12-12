@@ -1,5 +1,5 @@
 {
-    "version": "0.18.1",
+    "version": "0.18.2",
     "description": "A Unix-style shell written in Python, with a full-screen app and a guide called Pip.",
     "homepage": "https://github.com/ASHQEELA/myshell",
     "license": {
@@ -9,8 +9,8 @@
     "suggest": {
         "Node.js (for the full-screen app)": "nodejs-lts"
     },
-    "url": "https://github.com/ASHQEELA/myshell/releases/download/v0.18.1/myshell-windows.exe#/myshell.exe",
-    "hash": "8676c9aa4a6854bd099bd67c210b23578d91a0e97090bca35dd4a727f2800923",
+    "url": "https://github.com/ASHQEELA/myshell/releases/download/v0.18.2/myshell-windows.exe#/myshell.exe",
+    "hash": "b805ef2d1ab755cdbe3b0706b75b9790b11d4c5a6596d906dd144414b3bb33f5",
     "bin": "myshell.exe",
     "checkver": "github",
     "autoupdate": {
